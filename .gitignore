@@ -1,0 +1,7 @@
+/.venv/
+/data/
+/outputs/
+/benchmark-data.zip
+__pycache__/
+.ruff_cache/
+*.py[cod]
