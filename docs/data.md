@@ -2,6 +2,8 @@
 
 The archived input pack is `benchmark-data.zip`. Its files are listed in [data-manifest.json](../data-manifest.json). Run `python verify_data.py` after extraction to verify the file hashes.
 
+The [data license and attribution notice](../DATA_LICENSE.md) specifies the CC BY 4.0 terms for the benchmark data and identifies the sources of reused material.
+
 ## Structures and reference energies
 
 `structures/pool.jsonl` contains the 10,000 evaluated alloy structures and the 17 geometric outliers used in the reported sensitivity check. Each JSON line contains the original Li dataset structure ID and initial configuration. `ini.matrix` stores three lattice vectors as rows in Å, `ini.abc` stores fractional coordinates, and `ini.species` gives the elements in the same order. `ef_dft` is the archived formation energy in eV/atom and `vpa_rel` the archived relaxed volume in Å³/atom. `mean_abs_m` is the mean absolute site moment in μB. Tiers 1 and 2 form the benchmark pool. Tier 9 denotes outliers. The cleaning counts and the size of the original outlier set are in `pool_report.json`.

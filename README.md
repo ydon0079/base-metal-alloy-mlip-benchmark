@@ -43,4 +43,6 @@ Compare the new JSONL with `data/predictions/orb_mpa_torchsim_control_f005.jsonl
 
 ## Sources and reuse
 
+The project's source code and associated software documentation, including the source tagged `v1.0.0`, are licensed under [MIT](LICENSE). The original benchmark data in the Release archive are licensed under CC BY 4.0. See the [data license and attribution notice](DATA_LICENSE.md) for reuse terms and upstream credits.
+
 The reference structures and DFT energies derive from the [Li et al. DFT dataset, version 2](https://doi.org/10.5281/zenodo.10854500), licensed under CC BY 4.0. Cite the [accompanying article](https://doi.org/10.1039/D4TA00982G) when using the reference dataset. The LeMat-Bulk search uses the `compatible_pbe` partition. The archive includes the original per-ID matching decisions for the reported sensitivity analysis. See [data provenance and file formats](docs/data.md) and [model protocols](docs/models.md) for citation and version details.
